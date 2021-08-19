@@ -8,3 +8,4 @@ Features that will be considered for inclusion in future updates. Checkout featu
 - Compute minimal edits
 ## Misc.
 - Spell Check
+- thumbnail image
