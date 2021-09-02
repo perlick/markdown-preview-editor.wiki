@@ -9,3 +9,4 @@ Features that will be considered for inclusion in future updates. Checkout featu
 ## Misc.
 - Spell Check
 - thumbnail image
+- search document (ctrl+F)
