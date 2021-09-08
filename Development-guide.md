@@ -7,7 +7,7 @@ This page describes how to get up and running for development.
     - perlick/markdown-preview-editor
     - perlick/ckeditor5
 1. Open the markdown-preview-editor directory as a workspace in vscode
-1. press F5 to open a new instance of vscode with your local copy of the extension installed. See vscode [documentation](https://code.visualstudio.com/api/get-started/your-first-extension) for more info.
+1. press F5 to open a new instance of vscode with your local copy of the extension installed. See vscode [documentation](https://code.visualstudio.com/api/get-started/your-first-extension) for more info. Hint: make sure you have npm installed
 
 ## Making changes to the custom ckeditor package
 The markdown-preview-editor (MPE) uses a custom fork of the ckeditor5 package called ckeditor-build-vsce (CBV). By default, MPE will point at the version of CBV that is hosted on npm. If you want to test changes you make to your local copy of CBV, you have to run the following commands in your markdown-preview-editor repository.
